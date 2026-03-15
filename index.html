@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanam Gangadhar Reddy — Data Scientist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div class="noise"></div>
+<div class="scanline"></div>
+
+<!-- Scroll progress bar -->
+<div id="scroll-bar"></div>
+
+<!-- Cursor -->
+<div id="cursor"></div>
+<div id="cursor-trail"></div>
+
+<!-- Canvas background -->
+<canvas id="canvas-bg"></canvas>
+
+<!-- Navigation -->
+<nav>
+  <div class="nav-logo">VGR</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certificates">Certs</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <div class="hero-content">
+    <div class="hero-tag">Data Scientist in the making</div>
+
+    <h1  class="hero-name" data-text="GANGADHAR REDDY">
+      VANAM
+      <span>GANGADHAR<br>REDDY</span>
+    </h1>
+
+    <p class="hero-headline">
+      <b>B.Tech CSE (AI)</b> student at Annamacharya Institute of Technology and Sciences — passionate about <b>Data Science</b>, Machine Learning, and turning raw data into meaningful insights.
+    </p>
+
+    <div class="hero-btns">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact" class="btn btn-outline">Get in Touch</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span class="scroll-text">Scroll Down</span>
+  </div>
+</section>
+
+<!-- ═══ TICKER ═══ -->
+<div class="ticker-wrap">
+  <div class="ticker">
+    <div class="ticker-item"><div class="ticker-dot"></div> Python</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Machine Learning</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Data Science</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> SQL</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Power BI</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> NumPy</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Pandas</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> AI & Analytics</div>
+    <!-- Duplicate for seamless loop -->
+    <div class="ticker-item"><div class="ticker-dot"></div> Python</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Machine Learning</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Data Science</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> SQL</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Power BI</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> NumPy</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Pandas</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> AI & Analytics</div>
+  </div>
+</div>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about">
+  <div class="reveal-left">
+    <div class="section-label">Who I Am</div>
+    <h2 class="section-title">About<br><span style="background: linear-gradient(135deg,var(--accent),var(--accent2)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">Me.</span></h2>
+    <p class="about-text">
+      I'm Vanam Gangadhar Reddy, a Computer Science student specialising in Artificial Intelligence. I thrive on discovering patterns in data and transforming them into actionable intelligence. My goal is to become a Data Scientist who bridges the gap between complex algorithms and real-world impact.
+    </p>
+    <div class="about-stats">
+      <div class="stat-card">
+        <div class="stat-num">2+</div>
+        <div class="stat-label">Projects Built</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">9+</div>
+        <div class="stat-label">Skills Mastered</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">2027</div>
+        <div class="stat-label">Graduating Year</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">∞</div>
+        <div class="stat-label">Curiosity Level</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="reveal-right">
+    <div class="about-card">
+      <div class="section-label" style="margin-bottom: 1.5rem;">Education</div>
+
+      <div class="edu-item">
+        <div class="edu-dot"></div>
+        <div>
+          <div class="edu-title">B.Tech — Computer Science & Engineering (AI)</div>
+          <div class="edu-sub">Annamacharya Institute of Technology and Sciences</div>
+          <div class="edu-year">2023 – 2027 · Currently Pursuing</div>
+        </div>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-dot" style="background: var(--accent2); box-shadow: var(--glow2);"></div>
+        <div>
+          <div class="edu-title">Data Science Specialisation</div>
+          <div class="edu-sub" style="color: var(--accent2);">Focus: ML, Analytics & Python</div>
+          <div class="edu-year">Core academic track</div>
+        </div>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-dot" style="background: var(--accent3); box-shadow: 0 0 15px rgba(240,90,255,0.5);"></div>
+        <div>
+          <div class="edu-title">Power BI & Python Certifications</div>
+          <div class="edu-sub" style="color: var(--accent3);">Udemy · Python Life</div>
+          <div class="edu-year">Industry Certifications</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SKILLS ═══ -->
+<section id="skills">
+  <div class="skills-header reveal">
+    <div class="section-label" style="justify-content: center;">What I Work With</div>
+    <h2 class="section-title" style="text-align:center;">My <span style="background: linear-gradient(135deg,var(--accent),var(--accent2)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">Stack.</span></h2>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-item reveal stagger-1">
+      <span class="skill-icon">🐍</span>
+      <div class="skill-name">Python</div>
+    </div>
+    <div class="skill-item reveal stagger-2">
+      <span class="skill-icon">🐼</span>
+      <div class="skill-name">Pandas</div>
+    </div>
+    <div class="skill-item reveal stagger-3">
+      <span class="skill-icon">🔢</span>
+      <div class="skill-name">NumPy</div>
+    </div>
+    <div class="skill-item reveal stagger-4">
+      <span class="skill-icon">🗄️</span>
+      <div class="skill-name">SQL</div>
+    </div>
+    <div class="skill-item reveal stagger-5">
+      <span class="skill-icon">🤖</span>
+      <div class="skill-name">Machine Learning</div>
+    </div>
+    <div class="skill-item reveal stagger-6">
+      <span class="skill-icon">📊</span>
+      <div class="skill-name">Power BI</div>
+    </div>
+    <div class="skill-item reveal stagger-7">
+      <span class="skill-icon">🌐</span>
+      <div class="skill-name">HTML</div>
+    </div>
+    <div class="skill-item reveal stagger-8">
+      <span class="skill-icon">🎨</span>
+      <div class="skill-name">CSS</div>
+    </div>
+    <div class="skill-item reveal stagger-1">
+      <span class="skill-icon">⚡</span>
+      <div class="skill-name">JavaScript</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROJECTS ═══ -->
+<section id="projects">
+  <div class="projects-header reveal">
+    <div class="section-label">What I've Built</div>
+    <h2 class="section-title">Featured <span style="background: linear-gradient(135deg,var(--accent),var(--accent2)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">Projects.</span></h2>
+  </div>
+
+  <div class="projects-grid">
+    <div class="project-card reveal stagger-1">
+      <div class="project-num">01</div>
+      <div class="project-tag">Power BI · Data Visualization</div>
+      <h3 class="project-title">E-Commerce Sales Dashboard</h3>
+      <p class="project-desc">
+        Designed and developed a comprehensive Power BI dashboard to analyse e-commerce sales data. Integrated dynamic charts, filters, and tables to provide actionable business insights at a glance.
+      </p>
+      <div class="project-arrow">↗</div>
+    </div>
+
+    <div class="project-card reveal stagger-2">
+      <div class="project-num">02</div>
+      <div class="project-tag">Python · Automation</div>
+      <h3 class="project-title">Supermarket Bill Generation System</h3>
+      <p class="project-desc">
+        Built a fully automated billing system using Python that calculates totals, applies discounts, and generates formatted receipts — streamlining the checkout process with clean, modular code.
+      </p>
+      <div class="project-arrow">↗</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CERTIFICATES ═══ -->
+<section id="certificates">
+  <div class="reveal">
+    <div class="section-label">Recognition</div>
+    <h2 class="section-title">Certificates & <span style="background: linear-gradient(135deg,var(--accent2),var(--accent3)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">Awards.</span></h2>
+  </div>
+
+  <div class="cert-grid">
+    <div class="cert-card reveal stagger-1">
+      <div class="cert-icon">📘</div>
+      <div>
+        <div class="cert-name">Data Science Course Certificate</div>
+        <div class="cert-issuer">UDEMY · Online Learning Platform</div>
+      </div>
+    </div>
+
+    <div class="cert-card reveal stagger-2">
+      <div class="cert-icon">🐍</div>
+      <div>
+        <div class="cert-name">Python Programming Certificate</div>
+        <div class="cert-issuer">PYTHON LIFE · Certification Programme</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
+  <div class="contact-glow"></div>
+
+  <div class="reveal">
+    <div class="section-label" style="justify-content: center;">Let's Connect</div>
+    <h2 class="lets-connect" data-text="LET'S WORK<br>TOGETHER">
+      LET'S WORK<br>TOGETHER
+    </h2>
+    <p class="contact-sub">
+      I'm open to internships, collaborations, and learning opportunities in Data Science and AI. Reach out — let's build something meaningful.
+    </p>
+  </div>
+
+  <div class="contact-links reveal stagger-2">
+    <a href="mailto:gangadhareddy296@gmail.com" class="contact-link">
+      <span>📧</span> gangadhareddy296@gmail.com
+    </a>
+    <a href="tel:8309452952" class="contact-link">
+      <span>📱</span> 8309452952
+    </a>
+    <a href="https://www.linkedin.com/in/gangadhar-reddy-vanam-987b3934a" target="_blank" class="contact-link">
+      <span>💼</span> LinkedIn
+    </a>
+    <a href="https://github.com/gangadhar3123" target="_blank" class="contact-link">
+      <span>🐙</span> GitHub
+    </a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div style="display:flex; align-items:center; gap:0.8rem;">
+    <div class="footer-dot"></div>
+    <span>Available for opportunities</span>
+  </div>
+  <span>Vanam Gangadhar Reddy © 2024</span>
+  <span>CSE (AI) · AITS</span>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
